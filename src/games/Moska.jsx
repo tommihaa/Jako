@@ -979,15 +979,15 @@ export default function Moska({ onResult, showLog = true, soundOn = false, seeAl
   // ── Ihmispelaajan toiminnot ───────────────────────────────
   function humanToggleAtk(card) {
     if (!G || G.phase !== 'attack' || G.primaryAtk !== 0) return;
-    setSelAtk(prev => {
-      const has = prev.find(c => c.id === card.id);
-      if (has) return prev.filter(c => c.id !== card.id);
-      if (prev.length > 0 && prev[0].r !== card.r) {
-        addLog(M.badSameRank);
-        return prev;
-      }
-      return [...prev, card];
-    });
+    // Sääntötarkistus ja lokiviesti ovat päivitysfunktion ulkopuolella, koska React voi ajaa
+    // päivitysfunktion piirron aikana ja StrictMode kahdesti. Sivuvaikutus siellä voi kirjata
+    // viestin kahdesti (selvitys 18.11.2026, Kaanon/LAINAT.md Lähde 16).
+    const has = selAtk.some(c => c.id === card.id);
+    if (!has && selAtk.length > 0 && selAtk[0].r !== card.r) {
+      addLog(M.badSameRank);
+      return;
+    }
+    setSelAtk(prev => has ? prev.filter(c => c.id !== card.id) : [...prev, card]);
   }
 
   function humanConfirmAttack() {

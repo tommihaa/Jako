@@ -60,8 +60,9 @@ function pump() {
   busy = true;
   headInQueue = true;
   busyUntil = Date.now() + FIRST_MS + speechMs(queue[0]) + GAP_MS;
-  // Ensimmäinenkin viesti lähtee ajastimella, jottei ilmoitus päivitä Announceria
-  // kesken toisen komponentin päivityksen, ja jotta kohdistus ehtii viestiriville.
+  // Ensimmäinenkin viesti lähtee ajastimella, jotta kohdistus ehtii viestiriville (FIRST_MS).
+  // Aiempi toinen syy, ilmoitus kesken toisen komponentin päivityksen, poistui 18.11.2026.
+  // Sen ainoa löydetty lähde oli Moskan päivitysfunktio, joka korjattiin samalla.
   timer = setTimeout(() => {
     const next = /** @type {string} */ (queue.shift());
     headInQueue = false;
