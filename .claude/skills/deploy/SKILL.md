@@ -62,11 +62,18 @@ Vaihtoehto: `npx vercel ls jako` → uusin `● Ready` ja syntyi pushistasi. Mol
    2 kun luku ei onnistunut. Pixel on `43291JEKB08875` (USB). Lopuksi
    `adb -s 43291JEKB08875 forward --remove tcp:9333`.
 
+   **Selain on Brave, ja tuloste kertoo sen.** Tommi kuuntelee Bravella, ja Brave avaa saman
+   soketin kuin Chrome. Ensin käynnistynyt selain saa nimen `chrome_devtools_remote`,
+   myöhempi nimen `chrome_devtools_remote_<pid>`. Tarkista tulosteen kenttä `selain`
+   (`com.brave.browser`). Jos siinä lukee `com.android.chrome`, luettele soketit
+   (`adb -s <laite> shell grep devtools_remote /proc/net/unix`) ja ohjaa portti Braven
+   sokettiin. Todettu 16.12.2026 tabletilla ja Pixelillä (`Tyokalut/docs/AUDITOINTI-OIKEELLISUUS.md` › H12).
+
    **Ansa: älä aktivoi välilehteä.** `Target.activateTarget` ja `/json/activate` tuovat
    välilehden laitteen ruudulle. 19.10. aktivointi vaihtoi Pixelin näkyvän välilehden Tommin
    käsissä. Apuri lukee aktivoimatta. Taustalla jäätynyt välilehti ei vastaa evaluointiin, ja
-   kun Chrome itse on taustalla, `/json/list` ei vastaa lainkaan (exit 2). Silloin pyydä Tommia
-   tuomaan Chrome esiin, älä herätä sitä itse. Muut ansat (offline, siivous, TalkBackin puhe):
+   kun selain itse on taustalla, `/json/list` ei vastaa lainkaan (exit 2). Silloin pyydä Tommia
+   tuomaan selain esiin, älä herätä sitä itse. Muut ansat (offline, siivous, TalkBackin puhe):
    kokoelman muisti `workflow_tabletin_chrome_cdp.md`.
 
 ## Varoitukset & hätävara
