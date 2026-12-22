@@ -35,6 +35,27 @@
       button:active { transform: scale(0.97); }
       /* Ruudunlukijalle: näkymätön näkevälle. Tilanne-nappi tulee näkyviin
          näppäinkohdistuksella, jottei kohdistus katoa näkymättömään. */
+      /* Version päivitysmerkki (src/shared/versionBadge.js): kuusi pulssia ja sitten ohut kehys */
+      .ver-new { outline: 2px solid #C77DFF; outline-offset: 3px; border-radius: 4px;
+        animation: ver-pulse 4800ms ease-in-out 1; }
+      /* Kuten DG:n reminderAttention: 400 ms nousu ja 400 ms lasku kuusi kertaa, ja väri jäähtyy
+         kuumasta punaisesta purppuraksi koko sarjan ajan. */
+      @keyframes ver-pulse {
+        0% { outline-width: 1px; outline-color: #FF4136; }
+        8.33% { outline-width: 3px; outline-color: #FA4647; }
+        16.67% { outline-width: 2px; outline-color: #F64B58; }
+        25% { outline-width: 3px; outline-color: #F15068; }
+        33.33% { outline-width: 2px; outline-color: #EC5579; }
+        41.67% { outline-width: 3px; outline-color: #E85A8A; }
+        50% { outline-width: 2px; outline-color: #E35F9A; }
+        58.33% { outline-width: 3px; outline-color: #DE64AB; }
+        66.67% { outline-width: 2px; outline-color: #DA69BC; }
+        75% { outline-width: 3px; outline-color: #D56ECD; }
+        83.33% { outline-width: 2px; outline-color: #D073DE; }
+        91.67% { outline-width: 3px; outline-color: #CC78EE; }
+        100% { outline-width: 2px; outline-color: #C77DFF; }
+      }
+      @media (prefers-reduced-motion: reduce) { .ver-new { animation: none; } }
       .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
       .sr-focusable:focus-visible { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; white-space: normal; }
       /* Kunnioita käyttäjän liikkeenvähennysasetusta: sammuta animaatiot */

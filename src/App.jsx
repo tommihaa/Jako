@@ -10,6 +10,7 @@ import { hasSymbol, groupedCardNames } from './shared/helpers.js';
 import Spoken, { withoutEmoji, Sep } from './shared/Spoken.jsx';
 import { useT, useLang, LANGS } from './shared/i18n.jsx';
 import { loadPref, savePref, useStickySetting } from './shared/storage.js';
+import { SEEN_KEY, badgeState } from './shared/versionBadge.js';
 import { KANSA, NAME_GROUPS, POOL_BY_GROUP, firstVisitGroup } from './shared/playerGroups.js';
 import { SANASTO, MERKISTO, MERKISTO_KATEGORIAT, splitWithGlossary } from './shared/glossary.js';
 import { SFX, setTheme as setSfxTheme } from './shared/audio.js';
@@ -617,8 +618,26 @@ export default function App() {
   const [changelogData, setChangelogData]       = useState(null); // ladataan laiskasti changelogs/<lang>.js:stä
   // Lataa muutosloki kun se avataan, ja uudelleen jos kieli vaihtuu sen ollessa auki.
   useEffect(() => {
-    if (showChangelog) loadChangelog().then(setChangelogData).catch(() => {});
+    if (!showChangelog) return;
+    loadChangelog().then(setChangelogData).catch(() => {});
+    setVersionUnseen(false);
+    savePref(SEEN_KEY, APP_VERSION);
   }, [showChangelog]);
+  // Päivitysmerkki luetaan ennen kuin alla oleva efekti kirjoittaa `visited`-avaimen.
+  const [versionUnseen, setVersionUnseen] = useState(() => {
+    const b = badgeState(loadPref(SEEN_KEY, null), loadPref('visited', false), APP_VERSION);
+    if (b.save) savePref(SEEN_KEY, b.save);
+    return b.unseen;
+  });
+  // Version linkki avaa Tietoja-näkymän suoraan muutoslokin kohdalta.
+  const changelogRef = useRef(/** @type {HTMLDivElement | null} */ (null));
+  const [jumpToLog, setJumpToLog] = useState(false);
+  const openChangelog = () => { setShowInfo(true); setShowChangelog(true); setJumpToLog(true); };
+  useEffect(() => {
+    if (!jumpToLog || !showInfo || !changelogData) return;
+    changelogRef.current?.scrollIntoView?.({ block: 'start' });
+    setJumpToLog(false);
+  }, [jumpToLog, showInfo, changelogData]);
   const [showTodo, setShowTodo]                 = useState(false);
   const [showA2hs, setShowA2hs]                 = useState(false); // "Lisää aloitusnäytölle" -ohje
   const [showSrHelp, setShowSrHelp]             = useState(false); // Ruudunlukija-ohje
@@ -1262,7 +1281,7 @@ export default function App() {
         </div>
 
         {/* Muutosloki */}
-        <div style={{ border: `1px solid ${C.panelBorder}`, borderRadius: 12, background: 'rgba(255,255,255,0.02)', overflow: 'hidden' }}>
+        <div ref={changelogRef} style={{ border: `1px solid ${C.panelBorder}`, borderRadius: 12, background: 'rgba(255,255,255,0.02)', overflow: 'hidden' }}>
           <button
             onClick={() => setShowChangelog(v => !v)}
             style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%', padding: '14px', background: 'transparent', border: 'none', cursor: 'pointer', textAlign: 'left' }}
@@ -1571,8 +1590,15 @@ export default function App() {
           numerosarjana ilman kontekstia (kuunneltu 15.10.2026, docs/AUDITOINTI-RUUDUNLUKIJA.md › J-7).
           Näkyvä teksti on samaa muotoa sanoineen (Tommin toive 17.10.2026, J-33). */}
       <div style={{ fontSize: 10, color: '#b9c7b2', fontFamily: 'sans-serif', letterSpacing: 0.5 }}>
+        <button
+          type="button"
+          className={versionUnseen ? 'ver-new' : undefined}
+          onClick={openChangelog}
+          style={{ background: 'none', border: 'none', padding: '7px 6px', color: 'inherit', font: 'inherit', letterSpacing: 'inherit', textDecoration: 'underline', cursor: 'pointer' }}
+        >
         <span className="sr-only">{t('ui.a11y.version', { version: APP_VERSION, date: BUILD_DATE, time: BUILD_TIME })}</span>
         <span aria-hidden="true">{t('ui.a11y.version', { version: APP_VERSION, date: BUILD_DATE, time: BUILD_TIME, plain: true })}</span>
+        </button>
       </div>
     </main>
   );
