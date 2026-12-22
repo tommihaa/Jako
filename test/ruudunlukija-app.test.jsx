@@ -98,9 +98,9 @@ describe('ruudunlukija: App-tason näkymät (retro 19.10.2026)', () => {
     expect(root.textContent).toMatch(/ensimmäinen[\s\S]*toinen[\s\S]*kolmas/);
     scan('tulosruutu');
 
-    // Tilastopaneeli Info-paneelista, jokainen pelirivi auki.
+    // Tilastopaneeli Tietoja-paneelista, jokainen pelirivi auki.
     await act(async () => { fireEvent.click(/** @type {HTMLElement} */ (button(root, /Valikko/))); });
-    await act(async () => { fireEvent.click(/** @type {HTMLElement} */ (root.querySelector('button[aria-label="Info"]'))); });
+    await act(async () => { fireEvent.click(/** @type {HTMLElement} */ (root.querySelector('button[aria-label="Tietoja"]'))); });
     await act(async () => { fireEvent.click(/** @type {HTMLElement} */ (button(root, /Tilastot/))); });
     expect(root.textContent).toContain('Kasino');
     scan('tilastot');

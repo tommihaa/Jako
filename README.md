@@ -23,7 +23,7 @@ Tämä tiedosto pidetään tarkoituksella ohuena. Elävä tieto asuu ylläpidety
 |-----------|-------|
 | Agentin ohjeet, konventiot, arkkitehtuuri | `CLAUDE.md` |
 | Pelikohtaiset säännöt | `KOPUTUS.md`, `LAEPSY.md`, `KULTAKALA.md`, `MAIJA.md`, `KASINO.md`, `MOSKA.md`, `SEISKA.md`, `RISTISEISKA.md`, `PASKAHOUSU.md` |
-| Mitä on muuttunut | sovelluksen muutosloki (Info → Muutosloki) tai `git log` |
+| Mitä on muuttunut | sovelluksen muutosloki (Tietoja → Muutosloki) tai `git log` |
 | Pelien lista + esittely | itse sovellus (live-linkki yllä) |
 | Julkaisu | `.claude/skills/deploy` |
 

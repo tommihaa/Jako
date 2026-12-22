@@ -35,9 +35,9 @@ export const fi = {
       covered: ({ atk, def }) => `${atk}, päällä ${def}`,
     },
     loading: 'Ladataan…',
-    info: { title: 'ℹ Info', close: '✕ Sulje' },
+    info: { title: 'ℹ Tietoja', close: '✕ Sulje' },
     lang: { label: 'Kieli', tested: 'Testatut', untested: 'Testaamattomat', note: '✓ natiivi · web = konevarmistettu (ei natiivitarkistusta)' },
-    menu: { intro: ({ group, level, info, settings }) => `Jako on yhdeksän perinteisen korttipelin kokoelma. Ylhäällä ovat kielen valinta, jakaminen, ${info} ja ${settings}. Vastustajasi ja heidän tasonsa voit valita, nyt ne ovat ${group} ja taso ${level}. Valitse peli listasta. Tähdellä merkityistä peleistä sopii aloittaa.`, introToggle: "Mitä sivulla on?", back: '← Valikko', settings: 'Asetukset', info: 'Info', share: 'Jaa Jako⁹', recommended: 'Suosittu peli' },
+    menu: { intro: ({ group, level, info, settings }) => `Jako on yhdeksän perinteisen korttipelin kokoelma. Ylhäällä ovat kielen valinta, jakaminen, ${info} ja ${settings}. Vastustajasi ja heidän tasonsa voit valita, nyt ne ovat ${group} ja taso ${level}. Valitse peli listasta. Tähdellä merkityistä peleistä sopii aloittaa.`, introToggle: "Mitä sivulla on?", back: '← Valikko', settings: 'Asetukset', info: 'Tietoja', share: 'Jaa Jako⁹', recommended: 'Suosittu peli' },
     share: { title: 'Jako · ilmaiset korttipelit', text: 'Pelaa 9 korttipeliä suoraan selaimessa:', copied: 'Linkki kopioitu', scan: 'Skannaa koodi puhelimella tai jaa linkki', copy: 'Kopioi linkki', shareVia: 'Jaa…' },
     difficulty: { easy: 'Helppo', medium: 'Keskitaso', hard: 'Vaativa' },
     rulesAria: '{name}: näytä säännöt',
@@ -907,13 +907,13 @@ export const fi = {
   // shared/glossary.js:ssä) (term/selitys), joten täällä vain kehys + kategoriat + pelit-labelit.
   // en.js sisältää lisäksi sanasto/merkisto-käännökset (avaimena suomenkielinen termi).
   glossary: {
-    backInfo: '← Info',
+    backInfo: '← Tietoja',
     title: 'Sanasto & Merkistö',
     sanastoTitle: 'Sanasto 📖',
     sanastoIntro: 'Napauta termiä, niin selitys aukeaa alle. Korostetut termit aukeavat myös pelivalikon säännöistä.',
     merkistoTitle: 'Merkistö 🔣',
     merkistoIntro: 'Sovelluksessa käytetyt ikonit ja niiden merkitykset.',
-    backToInfo: '← Takaisin infoon',
+    backToInfo: '← Takaisin Tietoihin',
     cat: {
       perus: 'Perustermit',
       kortti: 'Kortit ja erikoistilanteet',
