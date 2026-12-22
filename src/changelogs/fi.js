@@ -15,6 +15,14 @@ export const CHANGELOG = [
   {
     date: '22.12.2026',
     items: [
+      'Etusivun alareunan versionumero avaa tämän muutoslokin. Kun Jako on päivittynyt, version ympärillä on purppura kehys, kunnes loki on avattu.',
+      'Kapealla puhelimella etusivun yläpalkki mahtuu näytölle kaikilla kielillä. Ennen Asetukset-nappi jäi osin reunan taakse.',
+      'Merkistössä Asetukset-napin selitys pitää taas paikkansa: sanasto ja merkistö ovat Tiedoissa, eivät Asetuksissa.',
+    ],
+  },
+  {
+    date: '22.12.2026',
+    items: [
       'ℹ-napin takana olevan näkymän nimi on nyt suomeksi Tietoja, ennen Info. Sama nimi on käytössä myös Itussa ja Superjatsissa.',
     ],
   },

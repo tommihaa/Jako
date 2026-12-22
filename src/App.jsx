@@ -399,7 +399,9 @@ function LangSelector({ lang, setLang, t, isMobile }) {
   ];
   const current = LANGS.find(l => l.code === lang) || LANGS[0];
   return (
-    <div style={{ position: 'relative', flexShrink: 0 }}>
+    // Puhelimessa valikko kiinnittyy koko nappiryhmään (päävalikon relative-kehys), koska tämän
+    // napin oikeasta reunasta mitattuna se menisi kapealla näytöllä vasemman reunan yli.
+    <div style={isMobile ? { minWidth: 0 } : { position: 'relative', flexShrink: 0 }}>
       <button
         onClick={() => setOpen(o => !o)}
         aria-expanded={open}
@@ -409,11 +411,12 @@ function LangSelector({ lang, setLang, t, isMobile }) {
           background: 'transparent', border: `1px solid ${open ? C.gold : C.panelBorder}`,
           color: open ? C.gold : C.dimAA, borderRadius: 9,
           padding: isMobile ? '6px 9px' : '9px 9px', cursor: 'pointer',
-          fontFamily: 'sans-serif', lineHeight: 1, flexShrink: 0,
+          fontFamily: 'sans-serif', lineHeight: 1, maxWidth: '100%',
         }}
       >
         <Flag code={current.code} />
-        {isMobile && <span style={{ fontSize: 12 }}>{current.name}</span>}  {/* omalla rivillään → tilaa koko nimelle */}
+        {/* Pitkä nimi lyhenee, ja alle 360 px:n näytöllä jää pelkkä lippu (index.html › .lang-name). */}
+        {isMobile && <span className="lang-name" style={{ fontSize: 12, lineHeight: 1.3, minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{current.name}</span>}
         <span style={{ fontSize: 9, opacity: 0.7 }}>{open ? '▲' : '▼'}</span>
       </button>
       {open && (
@@ -1544,7 +1547,7 @@ export default function App() {
           }}>
             JAKO<span aria-hidden="true" style={{ fontSize: 16, verticalAlign: 'super', letterSpacing: 2 }}>{GAMES.length}</span>
           </h1>
-          <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+          <div style={{ position: 'relative', display: 'flex', gap: 4, alignItems: 'center', minWidth: 0 }}>
             <LangSelector lang={lang} setLang={setLang} t={t} isMobile={isMobile} />{shareBtn}{infoBtn}{gearBtn}
           </div>
         </div>
