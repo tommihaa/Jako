@@ -3,7 +3,7 @@
 // käännös per julkaisu paisutti kansiota noin 450 kt:lla duplikaattidataa ja toisti
 // saman käännöstyön joka deployssa ilman käännösmuistia. Selaimen oma Käännä-toiminto
 // kattaa muut kielet niille jotka haluavat lukea lokin.
-// Ladataan laiskana chunkkina vasta kun Info → Muutosloki avataan.
+// Ladataan laiskana chunkkina vasta kun Tietoja → Muutosloki avataan.
 // Rivi on yleensä merkkijono. Kumottu rivi on sen sijaan { text, revoked }, jossa `revoked`
 // on lyhyt selitys siitä milloin ja miksi rivi lakkasi pitämästä paikkaansa. App.jsx piirtää
 // sen himmennettynä ja Kumottu-merkin kanssa. **Älä muokkaa tai poista vanhaa riviä:**
@@ -12,6 +12,12 @@
 // kielikohtaisia tiedostoja: tämän ylätunnisteen aiempi versio ohjeisti niin vielä
 // kolme viikkoa sen jälkeen kun käytäntö oli jo muuttunut.
 export const CHANGELOG = [
+  {
+    date: '22.12.2026',
+    items: [
+      'ℹ-napin takana olevan näkymän nimi on nyt suomeksi Tietoja, ennen Info. Sama nimi on käytössä myös Itussa ja Superjatsissa.',
+    ],
+  },
   {
     date: '25.10.2026',
     items: [
