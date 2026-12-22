@@ -925,7 +925,7 @@ export const hu = {
       'Vuoro': { label: 'Kör', selitys: 'Pont a pontjelző és a név után — ez a játékos van soron.' },
       'Ihmispelaaja': { label: 'Emberi játékos', selitys: 'Hero — ezt a játékost te játszod.' },
       'Koneäly': { label: 'Mesterséges intelligencia', selitys: 'Számítógép vezérelte ellenfél. A nevet a kiválasztott csoportból sorsoljuk.' },
-      'Asetukset': { label: 'Beállítások', selitys: 'Megnyitja a beállításokat, a játékszabályokat, a szótárt és a jeleket.' },
+      'Asetukset': { label: 'Beállítások', selitys: 'Megnyitja a beállításokat.' },
       'Info': { label: 'Infó', selitys: 'Részletesebb magyarázat — pl. a pontozási szabályok a Kasinóban.' },
       'Ääni päällä': { label: 'Hang bekapcsolva', selitys: 'A lap-effektek és fanfárok hallhatók.' },
       'Ääni pois': { label: 'Hang kikapcsolva', selitys: 'Minden hang elnémítva.' },

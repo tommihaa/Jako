@@ -926,7 +926,7 @@ export const rom = {
       'Vuoro': { label: 'Rindo', selitys: 'Jekh punkto pala o punkto-indikatori thaj o anav — kadale khelutnes si o rindo.' },
       'Ihmispelaaja': { label: 'Manuš-khelutno', selitys: 'Hero — kadale khelutnes kheles.' },
       'Koneäly': { label: 'Mašina-godji', selitys: 'Rivento stivime le kompjuterosa. O anav cirdolpe andai aldi grupa.' },
-      'Asetukset': { label: 'Lačharimata', selitys: 'Putrel le lačharimata, le khelimaske regule, o alavari thaj le simbule.' },
+      'Asetukset': { label: 'Lačharimata', selitys: 'Putrel le lačharimata.' },
       'Info': { label: 'Info', selitys: 'Majbuter agoripe — p.š. le ginavimaske regule ande Kasino.' },
       'Ääni päällä': { label: 'Bašalimo pe', selitys: 'Le kartake efektura thaj fanfare ašundon.' },
       'Ääni pois': { label: 'Bašalimo avri', selitys: 'Sa le bašalimata muklipe.' },

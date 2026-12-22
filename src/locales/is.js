@@ -923,7 +923,7 @@ export const is = {
       'Vuoro': { label: 'Umferð', selitys: 'Punktur eftir stigavísi og nafni — þessi leikmaður á umferðina.' },
       'Ihmispelaaja': { label: 'Mennskur leikmaður', selitys: 'Hero — þú spilar þennan leikmann.' },
       'Koneäly': { label: 'Tölvuvit', selitys: 'Tölvustýrður andstæðingur. Nafnið er dregið úr völdum hópi.' },
-      'Asetukset': { label: 'Stillingar', selitys: 'Opnar stillingar, leikjareglur, orðasafnið og táknin.' },
+      'Asetukset': { label: 'Stillingar', selitys: 'Opnar stillingar.' },
       'Info': { label: 'Upplýsingar', selitys: 'Ítarlegri skýring — t.d. stigareglurnar í Kasino.' },
       'Ääni päällä': { label: 'Hljóð á', selitys: 'Spilahljóð og lúðrar heyrast.' },
       'Ääni pois': { label: 'Hljóð af', selitys: 'Öll hljóð þögguð.' },

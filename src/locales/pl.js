@@ -932,7 +932,7 @@ export const pl = {
       'Vuoro': { label: 'Kolej', selitys: 'Kropka po wskaźniku punktów i imieniu — ten gracz ma kolej.' },
       'Ihmispelaaja': { label: 'Gracz-człowiek', selitys: 'Hero — tym graczem grasz ty.' },
       'Koneäly': { label: 'SI', selitys: 'Przeciwnik sterowany przez komputer. Imię wybierane jest z wybranej grupy.' },
-      'Asetukset': { label: 'Ustawienia', selitys: 'Otwiera ustawienia, zasady gry, słownik i symbole.' },
+      'Asetukset': { label: 'Ustawienia', selitys: 'Otwiera ustawienia.' },
       'Info': { label: 'Info', selitys: 'Bardziej szczegółowe wyjaśnienie — na przykład zasady punktacji w Kasino.' },
       'Ääni päällä': { label: 'Dźwięk włączony', selitys: 'Efekty kart i fanfary są słyszalne.' },
       'Ääni pois': { label: 'Dźwięk wyłączony', selitys: 'Wszystkie dźwięki wyłączone.' },

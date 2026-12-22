@@ -923,7 +923,7 @@ export const la = {
       'Vuoro': { label: 'Vices', selitys: 'Punctum post indicem punctorum et nomen — hic lusor vices habet.' },
       'Ihmispelaaja': { label: 'Lusor humanus', selitys: 'Hero — hunc lusorem ludis.' },
       'Koneäly': { label: 'Machina', selitys: 'Adversarius a computatro regitur. Nomen e grege electo trahitur.' },
-      'Asetukset': { label: 'Optiones', selitys: 'Aperit optiones, regulas lusus, glossarium et signa.' },
+      'Asetukset': { label: 'Optiones', selitys: 'Aperit optiones.' },
       'Info': { label: 'Info', selitys: 'Explanatio fusior — ex. regulae numerationis in Kasino.' },
       'Ääni päällä': { label: 'Sonus activus', selitys: 'Effectus chartarum et fanfarae audiuntur.' },
       'Ääni pois': { label: 'Sonus tacitus', selitys: 'Omnes soni taciti.' },

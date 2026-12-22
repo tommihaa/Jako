@@ -923,7 +923,7 @@ export const pt = {
       'Vuoro': { label: 'Vez', selitys: 'Um ponto depois do indicador de pontuação e do nome — este jogador tem a vez.' },
       'Ihmispelaaja': { label: 'Jogador humano', selitys: 'Hero — és tu que jogas este jogador.' },
       'Koneäly': { label: 'IA', selitys: 'Um adversário controlado pelo computador. O nome é sorteado do grupo escolhido.' },
-      'Asetukset': { label: 'Definições', selitys: 'Abre as definições, as regras do jogo, o glossário e os símbolos.' },
+      'Asetukset': { label: 'Definições', selitys: 'Abre as definições.' },
       'Info': { label: 'Info', selitys: 'Uma explicação mais detalhada — por exemplo, as regras de pontuação no Kasino.' },
       'Ääni päällä': { label: 'Som ligado', selitys: 'Os efeitos das cartas e as fanfarras são audíveis.' },
       'Ääni pois': { label: 'Som desligado', selitys: 'Todos os sons silenciados.' },

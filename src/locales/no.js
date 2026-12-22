@@ -924,7 +924,7 @@ export const no = {
       'Vuoro': { label: 'Tur', selitys: 'En prikk etter poengindikatoren og navnet — denne spilleren har turen.' },
       'Ihmispelaaja': { label: 'Menneskelig spiller', selitys: 'Hero — du spiller denne spilleren.' },
       'Koneäly': { label: 'KI', selitys: 'En datamaskinstyrt motstander. Navnet trekkes fra den valgte gruppen.' },
-      'Asetukset': { label: 'Innstillinger', selitys: 'Åpner innstillinger, spillregler, ordlisten og symbolene.' },
+      'Asetukset': { label: 'Innstillinger', selitys: 'Åpner innstillinger.' },
       'Info': { label: 'Info', selitys: 'En mer detaljert forklaring — f.eks. poengreglene i Kasino.' },
       'Ääni päällä': { label: 'Lyd på', selitys: 'Korteffekter og fanfarer er hørbare.' },
       'Ääni pois': { label: 'Lyd av', selitys: 'Alle lyder dempet.' },

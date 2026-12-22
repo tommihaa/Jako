@@ -932,7 +932,7 @@ export const cs = {
       'Vuoro': { label: 'Tah', selitys: 'Tečka za ukazatelem skóre a jménem — tento hráč je na tahu.' },
       'Ihmispelaaja': { label: 'Lidský hráč', selitys: 'Hero — tohoto hráče hraješ ty.' },
       'Koneäly': { label: 'Umělá inteligence', selitys: 'Soupeř řízený počítačem. Jméno se losuje z vybrané skupiny.' },
-      'Asetukset': { label: 'Nastavení', selitys: 'Otevírá nastavení, pravidla her, slovník a symboly.' },
+      'Asetukset': { label: 'Nastavení', selitys: 'Otevírá nastavení.' },
       'Info': { label: 'Info', selitys: 'Podrobnější vysvětlení — např. pravidla bodování v Kasinu.' },
       'Ääni päällä': { label: 'Zvuk zapnut', selitys: 'Karetní efekty a fanfáry jsou slyšet.' },
       'Ääni pois': { label: 'Zvuk vypnut', selitys: 'Všechny zvuky ztlumeny.' },

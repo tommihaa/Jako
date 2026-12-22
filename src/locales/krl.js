@@ -924,7 +924,7 @@ export const krl = {
       'Vuoro': { label: 'Vuoro', selitys: 'Piste pistemerkin da nimen jälgeh — tällä kizuajalla on vuoro.' },
       'Ihmispelaaja': { label: 'Ristikanžakizuaja', selitys: 'Hero — šie kizuat tämän kizuajan.' },
       'Koneäly': { label: 'Konehäly', selitys: 'Konehen ohjattava vaštuštaja. Nimi arvotah valitusta joukosta.' },
-      'Asetukset': { label: 'Šiännöt', selitys: 'Avuau šiännöt, kizan šiännöt, šanaston da merkistön.' },
+      'Asetukset': { label: 'Šiännöt', selitys: 'Avuau šiännöt.' },
       'Info': { label: 'Info', selitys: 'Tarkembi šelityš — esim. Kasinon pisteytyššiännöt.' },
       'Ääni päällä': { label: 'Iäni piällä', selitys: 'Korttitoiminnat da fanaalit ollah kuuluvissa.' },
       'Ääni pois': { label: 'Iäni poikeš', selitys: 'Kaikki iänet vaijetettu.' },

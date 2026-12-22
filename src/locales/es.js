@@ -923,7 +923,7 @@ export const es = {
       'Vuoro': { label: 'Turno', selitys: 'Un punto tras el indicador de puntuación y el nombre — este jugador tiene el turno.' },
       'Ihmispelaaja': { label: 'Jugador humano', selitys: 'Hero — tú juegas con este jugador.' },
       'Koneäly': { label: 'IA', selitys: 'Un rival controlado por el ordenador. El nombre se elige del grupo seleccionado.' },
-      'Asetukset': { label: 'Ajustes', selitys: 'Abre los ajustes, las reglas del juego, el glosario y los símbolos.' },
+      'Asetukset': { label: 'Ajustes', selitys: 'Abre los ajustes.' },
       'Info': { label: 'Info', selitys: 'Una explicación más detallada — p. ej. las reglas de puntuación en Kasino.' },
       'Ääni päällä': { label: 'Sonido activado', selitys: 'Los efectos de carta y las fanfarrias son audibles.' },
       'Ääni pois': { label: 'Sonido desactivado', selitys: 'Todos los sonidos silenciados.' },

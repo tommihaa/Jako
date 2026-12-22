@@ -931,7 +931,7 @@ export const en = {
       'Vuoro': { label: 'Turn', selitys: 'A dot after the score indicator and name: this player has the turn.' },
       'Ihmispelaaja': { label: 'Human player', selitys: 'Hero: you play this player.' },
       'Koneäly': { label: 'AI', selitys: 'A computer-controlled opponent. The name is drawn from the chosen group.' },
-      'Asetukset': { label: 'Settings', selitys: 'Opens settings, game rules, the glossary and the symbols.' },
+      'Asetukset': { label: 'Settings', selitys: 'Opens settings.' },
       'Info': { label: 'Info', selitys: 'A more detailed explanation, e.g. the scoring rules in Kasino.' },
       'Ääni päällä': { label: 'Sound on', selitys: 'Card effects and fanfares are audible.' },
       'Ääni pois': { label: 'Sound off', selitys: 'All sounds muted.' },

@@ -923,7 +923,7 @@ export const et = {
       'Vuoro': { label: 'Kord', selitys: 'Täpp punktiindikaatori ja nime järel — sellel mängijal on kord.' },
       'Ihmispelaaja': { label: 'Inimmängija', selitys: 'Hero — sina mängid seda mängijat.' },
       'Koneäly': { label: 'Tehisintellekt', selitys: 'Arvuti juhitud vastane. Nimi loositakse valitud grupist.' },
-      'Asetukset': { label: 'Seaded', selitys: 'Avab seaded, mängureeglid, sõnastiku ja tähistiku.' },
+      'Asetukset': { label: 'Seaded', selitys: 'Avab seaded.' },
       'Info': { label: 'Info', selitys: 'Üksikasjalikum selgitus — nt punktiarvestuse reeglid Kasinos.' },
       'Ääni päällä': { label: 'Heli sees', selitys: 'Kaardiefektid ja fanfaarid on kuuldavad.' },
       'Ääni pois': { label: 'Heli väljas', selitys: 'Kõik helid vaigistatud.' },

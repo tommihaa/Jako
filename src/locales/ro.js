@@ -923,7 +923,7 @@ export const ro = {
       'Vuoro': { label: 'Rând', selitys: 'Un punct după indicatorul de scor și nume — acest jucător e la rând.' },
       'Ihmispelaaja': { label: 'Jucător uman', selitys: 'Hero — pe acest jucător îl joci tu.' },
       'Koneäly': { label: 'Inteligență artificială', selitys: 'Un adversar controlat de calculator. Numele e tras la sorți din grupul ales.' },
-      'Asetukset': { label: 'Setări', selitys: 'Deschide setările, regulile jocurilor, glosarul și simbolurile.' },
+      'Asetukset': { label: 'Setări', selitys: 'Deschide setările.' },
       'Info': { label: 'Info', selitys: 'O explicație mai detaliată — de ex. regulile de punctaj în Kasino.' },
       'Ääni päällä': { label: 'Sunet pornit', selitys: 'Efectele cărților și fanfarele se aud.' },
       'Ääni pois': { label: 'Sunet oprit', selitys: 'Toate sunetele oprite.' },

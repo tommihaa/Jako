@@ -925,7 +925,7 @@ export const se = {
       'Vuoro': { label: 'Vuorru', selitys: 'Čuokkis čuoggáindeaddji ja nama maŋŋá — dán spealáris lea vuorru.' },
       'Ihmispelaaja': { label: 'Olmmošspealár', selitys: 'Hero — dán spealára spealát.' },
       'Koneäly': { label: 'Mašiidnajiena', selitys: 'Dihtoris stivrejuvvon vuostebealli. Namma geassojuvvo válljejuvvon joavkkus.' },
-      'Asetukset': { label: 'Heivehusat', selitys: 'Rahpá heivehusaid, spealu njuolggadusaid, sátnelistu ja mearkkaid.' },
+      'Asetukset': { label: 'Heivehusat', selitys: 'Rahpá heivehusaid.' },
       'Info': { label: 'Diehtu', selitys: 'Dárkilet čilgehus — omd. čuoggáidlohkama njuolggadusat Kasinos.' },
       'Ääni päällä': { label: 'Jietna alde', selitys: 'Goartadoaimmaid ja fanfáraid gullá.' },
       'Ääni pois': { label: 'Jietna eret', selitys: 'Buot jienat jaskat.' },

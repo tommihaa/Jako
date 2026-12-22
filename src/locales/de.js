@@ -923,7 +923,7 @@ export const de = {
       'Vuoro': { label: 'Zug', selitys: 'Ein Punkt nach der Punkteanzeige und dem Namen — dieser Spieler ist am Zug.' },
       'Ihmispelaaja': { label: 'Menschlicher Spieler', selitys: 'Hero — du spielst diesen Spieler.' },
       'Koneäly': { label: 'KI', selitys: 'Ein computergesteuerter Gegner. Der Name wird aus der gewählten Gruppe gelost.' },
-      'Asetukset': { label: 'Einstellungen', selitys: 'Öffnet Einstellungen, Spielregeln, das Glossar und die Symbole.' },
+      'Asetukset': { label: 'Einstellungen', selitys: 'Öffnet Einstellungen.' },
       'Info': { label: 'Info', selitys: 'Eine ausführlichere Erklärung — z. B. die Wertungsregeln in Kasino.' },
       'Ääni päällä': { label: 'Ton an', selitys: 'Karteneffekte und Fanfaren sind hörbar.' },
       'Ääni pois': { label: 'Ton aus', selitys: 'Alle Töne stummgeschaltet.' },
